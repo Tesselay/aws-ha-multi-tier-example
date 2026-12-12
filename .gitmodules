@@ -1,0 +1,3 @@
+[submodule "aws-ha-multi-tier"]
+	path = aws-ha-multi-tier
+	url = git@github.com:Tesselay/aws-ha-multi-tier.git
