@@ -8,7 +8,7 @@ HEALTH_PATH    	:= /healthz
 	local-build local-run-container \
 	local-test-build local-test-run local-test-smoke local-test-teardown
 
-all: init infrastructure release test
+all: local-build init infrastructure release test
 
 init help infrastructure release test teardown-all:
 	$(MAKE) -C aws-ha-multi-tier APP_NAME=$(APP_NAME) IMAGE_TAG=$(IMAGE_TAG) READINESS_PATH=$(READINESS_PATH) HEALTH_PATH=$(HEALTH_PATH) $@
